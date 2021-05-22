@@ -18,7 +18,6 @@ You can find APIs in the following table inside `window.PPlayer`.
 | <code>playlist: <a href="#song">Song</a>[]</code> _**get only**_ | Get current playlist |
 
 # Interfaces
-_Work in Progress_
 
 ## PenguinPlayerOptions
 | Property | Description | Default Value |
