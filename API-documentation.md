@@ -29,6 +29,16 @@ _Work in Progress_
 | `overrideVolume?: number` | Volume of the player | `1` or user setting |
 | <code>overridePlaymode?: <a href="#playmodes">Playmodes</a></code> | Playmode of the player | <code><a href="#playmodes">Playmodes</a>.ListLoop</code> or user setting |
 
+## Song
+| Property | Description |
+| -------- | ----------- |
+| `provider: string` | ID of the source provider |
+| `name: string` | Song name |
+| `artists: string` | Artists of the song, splitted with `, ` |
+| `album?: string` | Album of the song |
+| `thumbnail?: string` | Thumbnail URL of the song |
+| `thumbnailNoCrossOrigin?: string` | Should thumbnail be loaded without `crossOrigin`? |
+
 # Enums
 
 ## Playmodes
