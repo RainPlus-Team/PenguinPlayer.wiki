@@ -33,10 +33,49 @@ You can find APIs in the following table inside `window.PPlayer`.
 | -------- | ----------- |
 | `provider: string` | ID of the source provider |
 | `name: string` | Song name |
-| `artists: string` | Artists of the song, splitted with `, ` |
+| `artists: string` | Artists of the song, split with `, ` |
 | `album?: string` | Album of the song |
 | `thumbnail?: string` | Thumbnail URL of the song |
 | `thumbnailNoCrossOrigin?: string` | Should thumbnail be loaded without `crossOrigin`? |
+
+## Playlist
+This type can be either [`FilePlaylist`](#fileplaylist), [`NeteasePlaylist`](#neteaseplaylist) or [`QQPlaylist`](#qqplaylist)
+
+### BasePlaylist
+| Property | Description |
+| -------- | ----------- |
+| `type: string` | Type of playlist |
+| `options: any` | Options for playlist |
+
+### FilePlaylist
+This type is extended from [`BasePlaylist`](#baseplaylist)
+| Property | Description |
+| -------- | ----------- |
+| `type` = `"file"` | _None_ |
+| <code>options: <a href="#fileplaylistitem">FilePlaylistItem</a>[]</code> | Files in playlist |
+
+### NeteasePlaylist
+This type is extended from [`BasePlaylist`](#baseplaylist)
+| Property | Description |
+| -------- | ----------- |
+| `type` = `"netease"` | _None_ |
+| `options: string` | ID of playlist |
+
+### QQPlaylist
+This type is extended from [`BasePlaylist`](#baseplaylist)
+| Property | Description |
+| -------- | ----------- |
+| `type` = `"qq"` | _None_ |
+| `options: string` | ID of playlist |
+
+## FilePlaylistItem
+| Property | Description |
+| -------- | ----------- |
+| `name: string` | Song name |
+| `artists: string[]` | Song artists |
+| `url: string` | URL of the song file |
+| `thumbnail?: string` | Thumbnail URL of the song |
+| `album?: string` | Album name |
 
 # Enums
 
